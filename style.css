@@ -23,3 +23,31 @@ button.x{min-height:36px;border:1.5px solid #fecaca;background:#fff;color:var(--
 @media(max-width:860px){.grid2{grid-template-columns:1fr}}
 @media print{body{background:#fff}.noprint,header.top,footer{display:none}.panel{border:0}}
 /*nowrap-fix*/button.x{white-space:nowrap}table{table-layout:auto}@media(max-width:480px){td,th{padding-left:.2rem;padding-right:.2rem;font-size:.82rem}}
+
+/* Professional design layer (local polish): system fonts, no external assets. */
+:root{--p:#b45309;--p-dark:#92400e;--bg:#eef2f6;--card:#fff;--shadow:0 1px 2px #0f172a14,0 10px 30px -18px #0f172a40}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;background:radial-gradient(900px 380px at 85% -120px,#b4530926,transparent 60%),var(--bg);min-height:100vh}
+header.top,.top{position:sticky;top:0;z-index:5;background:#fffffff2;backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line),0 8px 24px -20px #0f172a66}
+.top h1{display:flex;align-items:center;gap:.6rem;letter-spacing:-.02em;font-size:1.45rem}
+.brand-mark{display:inline-grid;place-items:center;width:40px;height:40px;flex:0 0 auto;border-radius:12px;color:#fff;background:linear-gradient(135deg,#b45309,#92400e);box-shadow:0 8px 18px -8px #b45309}
+.brand-mark svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.panel{border-radius:16px;box-shadow:var(--shadow);padding:1.35rem}
+.panel h2{letter-spacing:-.01em;padding-bottom:.55rem;border-bottom:1px solid var(--line)}
+input,select,textarea{border-radius:10px;transition:border-color .15s,box-shadow .15s,background .15s}
+input:hover,select:hover,textarea:hover{border-color:#94a3b8}
+input:focus,select:focus,textarea:focus{outline:none;box-shadow:0 0 0 4px #b453092e}
+.btn{background:linear-gradient(135deg,#b45309,#92400e);box-shadow:0 8px 18px -10px #b45309;transition:transform .12s,filter .15s,box-shadow .15s}
+.btn:hover{background:linear-gradient(135deg,#b45309,#92400e);filter:brightness(1.08);transform:translateY(-1px)}
+.ghost,button.x{transition:border-color .15s,background .15s,transform .12s}
+.ghost:hover{background:#b453090f;transform:translateY(-1px)}
+button:focus-visible,a:focus-visible{outline:3px solid #b4530966;outline-offset:2px}
+button:active{transform:translateY(0) scale(.99)}
+tbody tr{transition:background .12s}tbody tr:hover{background:#b453090a}
+#empty,#hempty{text-align:center;padding:1.4rem 1rem;border:1.5px dashed #cbd5e1;border-radius:12px;background:#f8fafc}
+.ok:not([hidden]){background:#dcfce7;border:1px solid #86efac;border-radius:10px;padding:.65rem .85rem;font-weight:600}
+.err:not([hidden]){background:#fef2f2;border:1px solid #fecaca;border-radius:10px;padding:.65rem .85rem;font-weight:600}
+.demo-bar{background:linear-gradient(90deg,#b453091f,#b453090d);color:#334155;border-bottom:1px solid #b4530933;font-weight:600}
+::selection{background:#b4530933}
+@media(max-width:640px){.top h1{font-size:1.2rem}.brand-mark{width:34px;height:34px;border-radius:10px}.panel{padding:1rem;border-radius:14px}header.top,.top{position:static}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{body{background:#fff}.panel{box-shadow:none}}
